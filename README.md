@@ -62,3 +62,11 @@ The program will output the following:
 ## Visualization
 
 The fitness progression over generations can be visualized by plotting the `best_fitness_list` using `matplotlib.pyplot`.
+
+## Author
+
+- ameertufail
+
+## Version
+
+- 1.0.0
